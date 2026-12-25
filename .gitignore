@@ -1,0 +1,16 @@
+.mysql/
+.venv/
+__pycache__/
+*.py[cod]
+*.lock
+*.log
+contacts.json
+connection.json
+.env
+*.zip
+*.pdf
+*.exe
+.idea/
+.vscode/
+build/
+dist/
